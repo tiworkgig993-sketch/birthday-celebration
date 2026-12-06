@@ -79,12 +79,12 @@ function CardProvider({ children }: { children: React.ReactNode }) {
   const [selectedCard, setSelectedCard] = useState<Card | null>(null)
 
   const cards: Card[] = [
-  { id: "2", imageUrl: "/ref/girl2.jpg", alt: "My birthday", title: "My birthday" },
+  { id: "2", imageUrl: "/ref/girl2.jpg", alt: "My birthday 2023", title: "My birthday 2023" },
   { id: "3", imageUrl: "/ref/girl3.jpg", alt: "Navratri2026", title: "Navratri2026" },
   { id: "4", imageUrl: "/ref/girl4.jpg", alt: "River Rafting", title: "River Rafting" },
   { id: "5", imageUrl: "/ref/girl5.jpg", alt: "Randoms😍", title: "Randoms😍" },
   { id: "6", imageUrl: "/ref/girl6.jpg", alt: "The Trio❤️❤️", title: "The Trio❤️❤️" },
-  { id: "7", imageUrl: "/ref/girl7.jpg", alt: "Birthday 2023", title: "Birthday 2023" },
+  { id: "7", imageUrl: "/ref/girl7.jpg", alt: "Birthday 2026", title: "Birthday 2026" },
   { id: "8", imageUrl: "/ref/girl8.jpg", alt: "Navratri 2024", title: "Navratri 2024" },
   { id: "9", imageUrl: "/ref/girl9.jpg", alt: "Us always smiling", title: "Us always smiling" },
   { id: "10", imageUrl: "/ref/girl10.jpg", alt: "Wedding randoms", title: "Wedding randoms" },

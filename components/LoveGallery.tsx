@@ -37,12 +37,12 @@ const images = [
 ];
 
 const captions = [
-  "My birthday",
+  "My birthday 2023",
   "Navratri2026",
   "River Rafting",
   "Randoms😍",
   "The Trio❤️❤️",
-  "Birthday 2023",
+  "Birthday 2026",
   "Navratri 2024",
   "Us always smiling",
   "Wedding randoms",

@@ -148,7 +148,6 @@ export const HeroSection = () => {
         <div className="mt-2 xs:mt-4 sm:mt-6">
           <div className="h-px w-20 bg-[#9C7A3F]" />
           <p className="hero-body mt-3 xs:mt-4 sm:mt-6 max-w-sm sm:max-w-sm text-base xs:text-lg sm:text-base leading-[1.65] text-[#2c2c26]">Happy Birthday Poojaaa! ❤️🥳
-
 Tu meri life ke un special logon mein se hai jinke hone se sab kuch thoda aur beautiful lagta hai. Hamesha aise hi haste rehna, khush rehna aur apne saare dreams achieve karna. Bas life mein kitni bhi busy ho jaayein, apni dosti kabhi change nahi honi chahiye. Lots of love, bestie! ❤️🫂</p>
         </div>
       </div>
