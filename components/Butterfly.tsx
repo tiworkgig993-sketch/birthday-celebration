@@ -38,40 +38,41 @@ type NoteData = {
   id: string;
   title: string;
   text: string;
-  accent: string; // hex, drives wing color + fold mark
+  accent: string;
+  _id?: string;
 };
 
 const DEFAULT_NOTES: NoteData[] = [
   {
-    id: "n1",
-    title: "01",
-    text: "Every butterfly escapes... except me. I've been happily stuck with you since day one. 🤍",
-    accent: "#D98E7E",
+    "id": "n1",
+    "title": "01",
+    "text": "I hope life tujhe woh saari khushiyan de jinki tu kabhi khamoshi se wish karti hai, aur tere har dream ko ek beautiful reality banaye. ❤️",
+    "accent": "#D98E7E"
   },
   {
-    id: "n2",
-    title: "02",
-    text: "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai. 🫶",
-    accent: "#C9A15E",
+    "id": "n2",
+    "title": "02",
+    "text": "Bas tu life mein aage badhti reh, naye experiences le, apne dreams achieve kar aur kabhi khud par doubt mat kar. You deserve the best!",
+    "accent": "#C9A15E"
   },
   {
-    id: "n3",
-    title: "03",
-    text: "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi. 😭❤️",
-    accent: "#7E9C68",
+    "id": "n3",
+    "title": "03",
+    "text": "Dua hai ki aane wale saal tere liye endless opportunities, genuine happiness aur bahut saari beautiful memories lekar aayein. 🫶",
+    "accent": "#7E9C68"
   },
   {
-    id: "n4",
-    title: "04",
-    text: "Looks like you're really good at catching butterflies... no wonder you caught my heart so easily. ❤️",
-    accent: "#B27A94",
+    "id": "n4",
+    "title": "04",
+    "text": "Life ke har naye chapter mein tujhe success mile, sahi log milein aur har mod par kuch aisa ho jo tujhe genuinely happy kare.",
+    "accent": "#B27A94"
   },
   {
-    id: "n5",
-    title: "05",
-    text: "This butterfly landed in your hands for a moment... my heart chose to stay there forever. 🦋",
-    accent: "#7C8FA6",
-  },
+    "id": "n5",
+    "title": "05",
+    "text": "7 saal se teri journey ka thoda sa hissa dekh raha hoon, aur aage bhi bas yahi wish hai ki tu apni life mein itna kuch achieve kare ki ek din khud ko dekhkar proud feel kare. ❤️",
+    "accent": "#7C8FA6"
+  }
 ];
 
 /* ------------------------------- utilities -------------------------------- */

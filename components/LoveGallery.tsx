@@ -37,16 +37,16 @@ const images = [
 ];
 
 const captions = [
-  "Cutie 🥹",
-  "Baddie 😎",
-  "Pretty ✨",
-  "My Love 🤍",
-  "Sunshine ☀️",
-  "Angel 🪽",
-  "Beautiful 🌸",
-  "Dream Girl 💫",
-  "Queen 👑",
-  "Always You 🫶",
+  "My birthday",
+  "Navratri2026",
+  "River Rafting",
+  "Randoms😍",
+  "The Trio❤️❤️",
+  "Birthday 2023",
+  "Navratri 2024",
+  "Us always smiling",
+  "Wedding randoms",
+  "Uttarayan2026"
 ];
 
 const positions = [
